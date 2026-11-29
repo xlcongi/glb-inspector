@@ -83,7 +83,7 @@ It does not open `.gltf` + external textures, only self-contained `.glb`.
 If you also need to *fix* those names — sequential numbering, delivery checks,
 one `.glb` per object — that is a separate Blender add-on:
 
-**Batch Rename & glTF Export** — https://xiconqi.gumroad.com/l/wiixl
+**Batch Rename & glTF Export** — https://xlcongi.gumroad.com/l/wiixl
 
 ## License
 
